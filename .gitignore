@@ -1,0 +1,37 @@
+# Node & Frontend dependencies and build outputs
+node_modules/
+.svelte-kit/
+build/
+dist/
+.vite/
+
+# Rust & Tauri build artifacts
+src-tauri/target/
+src-tauri/WixTools/
+
+# Test, coverage, and log outputs
+coverage/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment & secret files
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Personal agent files (shared .agents/ and root instruction files are tracked)
+BLITZ.local.md
+CLAUDE.local.md
